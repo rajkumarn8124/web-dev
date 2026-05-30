@@ -1,0 +1,9 @@
+.a{text-align: center;color:rgb(158, 67, 67);}
+.b{text-align:center;color:green;}
+.profile{text-align: center;}
+.p{font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;color: black;}
+.profile{
+    height: 250;
+    width: 250;
+    background-color:lightgreen;
+}
